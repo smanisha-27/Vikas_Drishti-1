@@ -1,0 +1,16 @@
+# Secrets and local credentials
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local application state
+data/*.db
+data/*notification_log.csv
+.streamlit/secrets.toml.tmp

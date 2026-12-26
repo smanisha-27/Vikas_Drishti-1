@@ -1,0 +1,13 @@
+streamlit>=1.50.0
+pandas
+numpy
+scikit-learn
+plotly>=5.24.0
+matplotlib
+seaborn
+folium
+streamlit-folium
+requests>=2.32
+Pillow
+phonenumbers>=8.13
+email-validator>=2.1
